@@ -1,0 +1,1 @@
+![Logo rodapé](https://github.com/EvertonQuadros/SEMPrE/blob/master/Proj_images/logo%20wide.png)
