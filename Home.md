@@ -34,7 +34,7 @@ Proposta:
 ...
 
 Tecnologias:
-* **[`Netbeans IDE 8.2+`**](https://netbeans.org/)
+* [**`Netbeans IDE 8.2+`**](https://netbeans.org/)
 
 * **`Netbeans IDE 8.2+`**
 Java, 
