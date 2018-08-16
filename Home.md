@@ -20,13 +20,15 @@ Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul, Cam
 Projeto para Conclusão de Curso Superior em Análise e Desenvolvimento de Sistemas: 
 SEMPRE: Simulador Experiencial para Mapeamento das Proficiências Empreendedoras
 
-Estudante:
+### **Equipe do projeto:**
+
+**Estudante:**
 #### [`Éverton Quadros do Couto`](https://github.com/EvertonQuadros)
 
-Orientador(a):
+**Orientador(a):**
 Eliana Beatriz Pereira
 
-Coorientador(a):
+**Coorientador(a):**
 Shana Sabbado Flores
 
 Repositório Central:
