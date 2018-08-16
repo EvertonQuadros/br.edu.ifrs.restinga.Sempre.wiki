@@ -23,13 +23,13 @@ SEMPRE: Simulador Experiencial para Mapeamento das Proficiências Empreendedoras
 ### **Equipe do projeto:**
 
 **Estudante:**
-#### [`Éverton Quadros do Couto`](https://github.com/EvertonQuadros)
+#### [`Éverton Quadros do Couto`](http://lattes.cnpq.br/9114569157431914)
 
 **Orientador(a):**
 #### [`Eliana Beatriz Pereira`](http://lattes.cnpq.br/9547879715158363)
 
 **Coorientador(a):**
-Shana Sabbado Flores
+#### [`Shana Sabbado Flores`](http://lattes.cnpq.br/4390859529892584)
 
 Repositório Central:
 ...
