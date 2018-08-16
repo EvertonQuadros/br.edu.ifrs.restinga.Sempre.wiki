@@ -10,6 +10,8 @@ Na segunda parte do projeto Sempre, e uma vez feito o mapeamento (Coleta) e a an
 
 O projeto busca torna-se legado para a instituição no ensino do empreendedorismo, uma vez, além de facilitar o alcance das práticas empreendedoras, o sistema é desenvolvido para facilitar a modificação e atualização do sistema. Desta forma, futuramente o simulador poderá receber adições que contribuição com um escopo maior de estudantes, dentro das suas características particulares e gerais.
 
+***
+
 Ficha Técnica:
 
 Instituição:
@@ -33,7 +35,7 @@ Repositório Central:
 Proposta:
 ...
 
-Tecnologias:
+### **Tecnologias:**
 * [**`Netbeans IDE 8.2+`**](https://netbeans.org/)
 
 * **`Netbeans IDE 8.2+`**
