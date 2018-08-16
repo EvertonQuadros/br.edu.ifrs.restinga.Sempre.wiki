@@ -1,4 +1,4 @@
-## Bem vindo ao projeto SEMPRE Wiki!
+## BEM VINDO AO SEMPRE WIKI!
 
 ![Title Image](https://github.com/EvertonQuadros/SEMPrE/blob/master/Proj_images/logo%20red.png)
 
