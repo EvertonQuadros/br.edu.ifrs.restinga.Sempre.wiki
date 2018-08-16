@@ -19,7 +19,7 @@ Projeto para Conclusão de Curso Superior em Análise e Desenvolvimento de Siste
 SEMPRE: Simulador Experiencial para Mapeamento das Proficiências Empreendedoras
 
 Estudante:
-Éverton Quadros do Couto
+#### [`Éverton Quadros do Couto`](https://github.com/EvertonQuadros)
 
 Orientador(a):
 Eliana Beatriz Pereira
@@ -44,4 +44,4 @@ Fast JSON.
 
 ***
 
-Wikimarkdown Help.
+[**`Wiki MarkDown Help`**](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
