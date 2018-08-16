@@ -25,8 +25,7 @@ SEMPRE: Simulador Experiencial para Mapeamento das Proficiências Empreendedoras
 **Estudante:**
 #### [`Éverton Quadros do Couto`](http://lattes.cnpq.br/9114569157431914)
 
-**Orientador(a):**
-#### [`Eliana Beatriz Pereira`](http://lattes.cnpq.br/9547879715158363)
+**Orientador(a):[`Eliana Beatriz Pereira`](http://lattes.cnpq.br/9547879715158363)**
 
 **Coorientador(a):**
 #### [`Shana Sabbado Flores`](http://lattes.cnpq.br/4390859529892584)
