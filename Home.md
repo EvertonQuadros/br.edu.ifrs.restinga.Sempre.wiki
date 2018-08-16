@@ -26,7 +26,7 @@ SEMPRE: Simulador Experiencial para Mapeamento das Proficiências Empreendedoras
 #### [`Éverton Quadros do Couto`](https://github.com/EvertonQuadros)
 
 **Orientador(a):**
-Eliana Beatriz Pereira
+#### [`Eliana Beatriz Pereira`](http://lattes.cnpq.br/9547879715158363)
 
 **Coorientador(a):**
 Shana Sabbado Flores
