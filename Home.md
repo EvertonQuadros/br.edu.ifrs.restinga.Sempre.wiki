@@ -10,10 +10,30 @@ Na segunda parte do projeto Sempre, e uma vez feito o mapeamento (Coleta) e a an
 
 Ficha Técnica:
 
-Projeto: 
-Simulador Experiencial para Mapeamento d
+Projeto para Conclusão de Curso Superior em Análise e Desenvolvimento de Sistemas: 
+SEMPRE: Simulador Experiencial para Mapeamento das Proficiências Empreendedoras
 
 Estudante:
 Éverton Quadros do Couto
 
-Or
+Orientador(a):
+Eliana Beatriz Pereira
+
+Coorientador(a):
+Shana Sabbado Flores
+
+Repositório Centra:
+...
+
+Tecnologias:
+Java, 
+C++ *, 
+RESTful, 
+Pixel Art, 
+IA, 
+H2 db, 
+Fast JSON.
+
+***
+
+Wikimarkdown Help.
