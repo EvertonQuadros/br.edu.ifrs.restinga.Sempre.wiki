@@ -14,4 +14,4 @@ Durante a continuação do projeto `Em(a)preendendo`, da qual fiz parte, e com f
 
 ¹Para aumentar a confiabilidade do questionário adotou-se metodologias para validação dos resultados, como o [`coeficiente alfa de Cronbach`](http://soniavieira.blogspot.com/2015/10/alfa-de-cronbach.html).
 ²
-³
+³[“THE FIRST STEP IN PROACTIVELY MANAGING  STUDENTS’ CAREERS:  TEACHING SELF-SWOT ANALYSIS” | Lon Addams, Weber State University | Anthony T. Allr ed, Weber State University.](https://www.abacademies.org/articles/aeljvol17no42013.pdf#page=51)
