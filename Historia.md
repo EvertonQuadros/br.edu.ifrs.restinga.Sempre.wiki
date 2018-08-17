@@ -10,7 +10,7 @@ A ideia do projeto `Sempre` nasceu de dois projetos de pesquisa realizados em 20
 
 Tendo em vista os problemas observados, decidiu-se então devolver um segundo projeto chamado DRE, que busca informatizar o questionário, de forma, a facilitar a coleta dos dados e eliminar a manipulação durante a transferência da coleta para a tabulação. O projeto entretanto ainda possui os mesmos problemas observador na coleta dos dados, uma vez que a base do questionário é a mesma do projeto anterior. A analise também é feita manualmente, bem como a aplicação da validação.
 
-Durante a continuação do projeto `Em(a)preendendo`, da qual fiz parte, e com foco no mapeamento das melhores práticas no ensino do empreendedorismo, foi possível observar a importância² do mapeamento das proficiências do empreendedor como forma de aplicar ações direcionadas a diferentes perfis, baseadas por exemplo em análises SWOT³.
+Durante a continuação do projeto `Em(a)preendendo`, da qual fiz parte, e com foco no mapeamento das melhores práticas no ensino do empreendedorismo, foi possível observar a importância² do mapeamento das proficiências do empreendedor como forma de aplicar ações direcionadas a diferentes perfis, baseadas por exemplo no planejamento de carreira a partir de autoanálises em modelos como a SWOT³.
 
 ¹ Para aumentar a confiabilidade do questionário adotou-se metodologias para validação dos resultados, como o [`coeficiente alfa de Cronbach`](http://soniavieira.blogspot.com/2015/10/alfa-de-cronbach.html).
 
