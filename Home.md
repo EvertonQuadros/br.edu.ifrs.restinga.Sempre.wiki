@@ -35,16 +35,14 @@ Proposta:
 ...
 
 ### **Tecnologias:**
+Java,
+C++ *,
 * [**`Netbeans IDE 8.2+`**](https://netbeans.org/)
-
-* **`Netbeans IDE 8.2+`**
-Java, 
-C++ *, 
 RESTful, 
-Pixel Art, 
 IA, 
-H2 db, 
-Fast JSON.
+H2 db,
+Fast JSON,
+Pixel Art
 
 ***
 
