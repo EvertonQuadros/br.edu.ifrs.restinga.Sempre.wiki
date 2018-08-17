@@ -12,8 +12,8 @@ Tendo em vista os problemas observados, decidiu-se então devolver um segundo pr
 
 Durante a continuação do projeto `Em(a)preendendo`, da qual fiz parte, e com foco no mapeamento das melhores práticas no ensino do empreendedorismo, foi possível observar a importância² do mapeamento das proficiências do empreendedor como forma de aplicar ações direcionadas a diferentes perfis, baseadas por exemplo em análises SWOT³.
 
-¹Para aumentar a confiabilidade do questionário adotou-se metodologias para validação dos resultados, como o [`coeficiente alfa de Cronbach`](http://soniavieira.blogspot.com/2015/10/alfa-de-cronbach.html).
+¹ Para aumentar a confiabilidade do questionário adotou-se metodologias para validação dos resultados, como o [`coeficiente alfa de Cronbach`](http://soniavieira.blogspot.com/2015/10/alfa-de-cronbach.html).
 
-²
+² 
 
-³[“THE FIRST STEP IN PROACTIVELY MANAGING  STUDENTS’ CAREERS:  TEACHING SELF-SWOT ANALYSIS” | Lon Addams, Weber State University | Anthony T. Allr ed, Weber State University.](https://www.abacademies.org/articles/aeljvol17no42013.pdf#page=51)
+³ [“THE FIRST STEP IN PROACTIVELY MANAGING  STUDENTS’ CAREERS:  TEACHING SELF-SWOT ANALYSIS” | Lon Addams, Weber State University | Anthony T. Allr ed, Weber State University.](https://www.abacademies.org/articles/aeljvol17no42013.pdf#page=51)
