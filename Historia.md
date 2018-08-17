@@ -20,3 +20,6 @@ Durante o segundo ano do projeto `Em(a)preendendo` - da qual fiz parte - e com f
 
 Projetos relacionados:
 
+| Nome: | Estudante: | Orientador: | Coorientador: | 
+| --- | --- | --- | --- |
+| **`Dr E - jogo para competências empreendedoras`** | Dhienifer Drieli Oliveira da Silva | Regio Antonio Michelin ||
