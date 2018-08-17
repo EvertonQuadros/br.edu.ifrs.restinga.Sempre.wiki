@@ -2,6 +2,8 @@
 
 ***
 
+## **Visão Geral:**
+
 **O projeto Sempre é um projeto para trabalho de conclusão que traz um ambiente experiencial (através da imersão e experimentação), permitindo que seja possível mapear as proficiências, competências ou capacidades em empreendedorismo do usuário. Com foco de aplicação dentro do ambiente acadêmico, os principais utilizadores deste simulador são os estudantes e professores. O simulador em si é um jogo que tem como base a interação através da imersão, e dentro deste ambiente situações (eventos) são geradas de forma aleatória, permitindo que delas seja possível avaliar as ações e construir padrão comportamental (perfil) do usuário, permitindo assim a criação e a validação de um mapeamento que consiste em um conjunto de proficiências empreendedoras, e tudo isso em tempo real. Por fim, o simulador introduz elementos aleatórios a experiência do usuário para evitar a previsibilidade e desta forma trazer resultados fidedignos e espontâneos.**
 
 **Na segunda parte do projeto Sempre, e uma vez feito o mapeamento (Coleta) e a análise, os dados serão enviados para um banco de dados em servidor externo. Este armazenamento será realizado através de uma comunicação REST entre o cliente e servidor, permitindo futuras consultas aos resultados obtidos de diversas amostras, e viabilizando uma rápida e automática tabulação dos dados mesmo em grandes quantidades. Individualmente o envio dos dados será realizado a partir de um arquivo contendo todos os dados pertinentes ao mapeamento previamente realizado, e é formatado para evitar a alteração manual pelo usuário, ao mesmo tempo que oferece mecanismos para envio posterior, mesmo em caso de erro inicial (queda de internet, impossibilidade de conexão com o servidor...).**
