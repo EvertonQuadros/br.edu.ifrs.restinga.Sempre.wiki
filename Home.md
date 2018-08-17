@@ -14,12 +14,11 @@ O projeto busca torna-se legado para a instituição no ensino do empreendedoris
 
 ## **Informações do Projeto:**
 
-**Instituição:
-[`Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul, Campus Restinga`](https://ifrs.edu.br/restinga/)**
+**Instituição:[`Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul, Campus Restinga`](https://ifrs.edu.br/restinga/)**
 
 **Projeto para Conclusão de Curso Superior em Análise e Desenvolvimento de Sistemas:**
- 
-**SEMPRE: Simulador Experiencial para Mapeamento das Proficiências Empreendedoras**
+
+**`SEMPRE: Simulador Experiencial para Mapeamento das Proficiências Empreendedoras`**
 
 ### **Equipe do projeto:**
 
