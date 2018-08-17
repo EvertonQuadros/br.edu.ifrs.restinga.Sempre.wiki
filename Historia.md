@@ -24,8 +24,8 @@
 
 ***
 
-**¹ Para aumentar a confiabilidade do questionário adotou-se metodologias para validação dos resultados, como o [`coeficiente alfa de Cronbach`](http://soniavieira.blogspot.com/2015/10/alfa-de-cronbach.html).**
+** ¹ Para aumentar a confiabilidade do questionário adotou-se metodologias para validação dos resultados, como o [`coeficiente alfa de Cronbach`](http://soniavieira.blogspot.com/2015/10/alfa-de-cronbach.html).**
 
-**² [The virtuous cycle of discovery and creation of entrepreneurial opportunities | Shaker A. Zahra](https://onlinelibrary.wiley.com/doi/full/10.1002/sej.47)*
+** ² [The virtuous cycle of discovery and creation of entrepreneurial opportunities | Shaker A. Zahra](https://onlinelibrary.wiley.com/doi/full/10.1002/sej.47)*
 
-**³ [“THE FIRST STEP IN PROACTIVELY MANAGING  STUDENTS’ CAREERS:  TEACHING SELF-SWOT ANALYSIS” | Lon Addams, Weber State University | Anthony T. Allr ed, Weber State University.](https://www.abacademies.org/articles/aeljvol17no42013.pdf#page=51)**
+** ³ [“THE FIRST STEP IN PROACTIVELY MANAGING  STUDENTS’ CAREERS:  TEACHING SELF-SWOT ANALYSIS” | Lon Addams, Weber State University | Anthony T. Allr ed, Weber State University.](https://www.abacademies.org/articles/aeljvol17no42013.pdf#page=51)**
