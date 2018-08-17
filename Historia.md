@@ -20,6 +20,8 @@ Durante o segundo ano do projeto `Em(a)preendendo` - este da qual fiz parte - e 
 
 Projetos relacionados:
 
-| Nome: | Estudante: | Orientador: | Coorientador: | 
-| --- | --- | --- | --- |
-| **`Dr E - jogo para competências empreendedoras`** | Dhienifer Drieli Oliveira da Silva | Regio Antonio Michelin ||
+| Nome: | Bolsista: | Orientador:| 
+| --- | --- | --- |
+| **`Em(A)preendendo: perspectivas para a educação empreendedora no IFRS - Campus Restinga (2016)`** | Anderson Raphael Padilha de Oliveira | Shana Sabbado Flores |
+| **`Em(A)preendendo: perspectivas para a educação empreendedora no IFRS - Campus Restinga (2017)`** | Éverton Quadros do Couto | Shana Sabbado Flores |
+| **`Dr E - jogo para competências empreendedoras`** | Dhienifer Drieli Oliveira da Silva | Régio Antonio Michelin ||
