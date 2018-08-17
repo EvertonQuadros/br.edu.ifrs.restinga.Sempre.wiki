@@ -12,7 +12,7 @@ O projeto busca torna-se legado para a instituição no ensino do empreendedoris
 
 ***
 
-## Ficha Técnica:
+## **Informações do Projeto:**
 
 **Instituição:[`Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul, Campus Restinga`](https://ifrs.edu.br/restinga/)**
 
