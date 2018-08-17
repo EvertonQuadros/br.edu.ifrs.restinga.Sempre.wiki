@@ -6,7 +6,7 @@ A ideia do projeto `Sempre` nasceu de dois projetos de pesquisa realizados em 20
 * Grande quantidade de questões, sendo cinco por proficiência, totalizando cinquenta.
 * Previsibilidade devido a pré-definição na ordem e nas respostas.
 * Retrabalho e propensão a erros humanos durante a transferência dos dados do questionário para tabulação.
-* Volume de dados para tabular e analisar¹ após a aplicação do questionário.
+* Volume de dados para tabular, validar¹ e analisar após a aplicação do questionário aos estudantes.
 
 Tendo em vista os problemas observados, decidiu-se então devolver um segundo projeto chamado DRE, que busca informatizar o questionário, de forma, a facilitar a coleta dos dados e eliminar a manipulação durante a transferência da coleta para a tabulação. O projeto entretanto ainda possui os mesmos problemas observador na coleta dos dados, uma vez que a base do questionário é a mesma do projeto anterior. A analise também é feita manualmente, bem como a aplicação da validação.
 
