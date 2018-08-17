@@ -28,9 +28,8 @@ O projeto busca torna-se legado para a instituição no ensino do empreendedoris
 
 **Coorientador(a):[`Shana Sabbado Flores`](http://lattes.cnpq.br/4390859529892584)**
 
-**
 
-Repositório Central:
+### **Repositório Central:**
 ...
 
 Proposta:
