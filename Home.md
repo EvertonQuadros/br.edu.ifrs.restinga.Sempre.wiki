@@ -34,10 +34,11 @@ O projeto busca torna-se legado para a instituição no ensino do empreendedoris
 
 
 ### **Repositório Central:**
-...
 
-Proposta:
-...
+[**`br.edu.ifrs.restinga.Sempre`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Sempre/wiki/)
+
+### **Proposta:**
+A educação empreendedora vem ganhando cada vez mais importância para as instituições de ensino, para aproximar os estudantes do mercado de trabalho, para tal, surgem as metodologias experienciais, que fomentam o empreendedorismo através do “aprender fazendo”. Entretanto, um dos desafios da implementação das metodologias experienciais, é a necessidade de se mapear o perfil empreendedor, de forma, a conduzir uma ação orientada as proficiências individuais de cada estudante. As ferramentas utilizadas normalmente para este propósito são os questionários estáticos e lineares, que não oferecem uma precisão quando preenchidos por mais de uma vez, e muitas vezes são longos e cansativos, e outro problema é que muitas vezes as perguntas condicionam as respostas ou não abordam todas as possibilidades. A análise dos dados após o preenchimento dos formulários através de planilhas também é cansativo e sujeitos a erros humanos, prejudicando a precisão dos resultados obtidos. A proposta do SEMPrE é atuar de maneira auxiliar no mapeamento do perfil empreendedor individual, favorecendo de forma dinâmica e facilitada a coleta dos dados, e rápida e precisa a análise das informações. O simulador deve coletar informações em tempo real sobre as decisões realizadas no ambiente virtual, e, assim que a simulação for concluída, o sistema precisa gerar um relatório mostrando uma visão geral do perfil empreendedor para o usuário e detalhado para o banco de dados. A ideia é que o sistema gere eventos aleatórios durante a simulação, e que as decisões tenham pesos de acordo com o evento, tempo de reação, cenário atual e possivelmente outras variáveis. O sistema deverá monitorar padrões, para que seja possível realizar uma validação das decisões do usuário e gerar um mapa de variação das competências ao longo do tempo. O simulador será implementado em plataforma desktop e deve utilizar uma comunicação REST com um servidor externo para publicação do mapeamento do perfil e posterior interpretação dos dados, esta função será realizada utilizando técnicas de segurança como Token de autenticação e Hash para validação das informações enviadas em um arquivo mapa em JSON. O simulador será desenvolvido na linguagem Java, e possivelmente utilizar-se-ão outras tecnologias para ampliar a qualidade do projeto.
 
 ### **Tecnologias:**
 Java,
