@@ -4,9 +4,9 @@
 
 **A ideia do projeto **`Sempre`** nasceu de dois projetos de pesquisa realizados em 2017 na instituição, o `Em(A)preendendo: perspectivas para a educação empreendedora no IFRS - Campus Restinga` e o `Dr E - jogo para competências empreendedoras`, ambos com foco no empreendedorismo. O primeiro que tem como principal resultado a construção de um questionário para mapear as competências dos estudantes através das respostas obtidas. Entretanto durante a aplicação do questionário observou-se dificuldades nas três etapas do experimento, a coleta, a tabulação e a análise dos dados. Entre as principais problemas identificados podemos destacar:**
 * ***Grande quantidade de questões, sendo quatro por proficiência, totalizando cinquenta (mais questões adicionais).***
-* ***Previsibilidade devido a pré-definição na ordem e nas respostas.***
-* ***Retrabalho e propensão a erros humanos durante a transferência dos dados do questionário para tabulação.***
-* ***Volume de dados para tabular, validar¹ e analisar após a aplicação do questionário aos estudantes.***
+* **Previsibilidade devido a pré-definição na ordem e nas respostas.**
+* **Retrabalho e propensão a erros humanos durante a transferência dos dados do questionário para tabulação.**
+* **Volume de dados para tabular, validar¹ e analisar após a aplicação do questionário aos estudantes.**
 
 **Tendo em vista os problemas observados, decidiu-se então devolver um segundo projeto chamado `Dr E - jogo para competências empreendedoras`, que buscou informatizar o questionário, desta forma, facilitando a coleta e eliminando a manipulação durante a fase de transferência e a tabulação dos dados. O projeto entretanto ainda possui os mesmos problemas observados no questionário estático, principalmente na coleta dos dados, uma vez que a sua base de perguntas é a mesma do projeto anterior. A validação e a análise também é feita manualmente, neste caso, ainda que os dados estejam a disposição imediatamente após a coleta.**
 
