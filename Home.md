@@ -59,6 +59,7 @@
 
 
 ![JAVA](https://raw.githubusercontent.com/EvertonQuadros/br.edu.ifrs.restinga.Sempre/master/Proj_images/pemrograman%20java.png)
+![NetBeans IDE](https://raw.githubusercontent.com/EvertonQuadros/br.edu.ifrs.restinga.Sempre/master/Proj_images/netbeans.jpg)
 ![LibGDX](https://raw.githubusercontent.com/EvertonQuadros/br.edu.ifrs.restinga.Sempre/master/Proj_images/gdx.png)
 
 ***
