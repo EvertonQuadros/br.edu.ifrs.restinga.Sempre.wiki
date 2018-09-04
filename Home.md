@@ -49,6 +49,7 @@
 * [**`C++`**](https://www.programiz.com/cpp-programming),
 * [**`Netbeans IDE 8.2+`**](https://netbeans.org/)
 * [**`MAVEN`**](http://maven.apache.org)
+* [**`Gradle`**](https://gradle.org/)
 * [**`REST Web Services`**](https://www.codecademy.com/articles/what-is-rest), 
 * [**`Inteligência Artificial`**](https://www.sas.com/en_us/insights/analytics/what-is-artificial-intelligence.html), 
 * [**`H2 Database`**](http://www.h2database.com/html/main.html),
