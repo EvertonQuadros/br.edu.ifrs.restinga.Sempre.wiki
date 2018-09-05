@@ -2,7 +2,7 @@
 
 ## ***História:***
 
-**A ideia do projeto **`Sempre`** nasceu de dois projetos de pesquisa realizados em 2017 na instituição, o `Em(A)preendendo: perspectivas para a educação empreendedora no IFRS - Campus Restinga` e o `Dr E - jogo para competências empreendedoras`, ambos com foco no empreendedorismo. O primeiro que tem como principal resultado a construção de um questionário para mapear as competências dos estudantes através das respostas obtidas. Entretanto durante a aplicação do questionário observou-se dificuldades nas três etapas do experimento, a coleta, a tabulação e a análise dos dados. Entre as principais problemas identificados podemos destacar:**
+**A ideia do projeto **`Sempre`** nasceu de dois outros trabalhos de pesquisa realizados em 2017 na instituição, o `Em(A)preendendo: perspectivas para a educação empreendedora no IFRS - Campus Restinga` e o `Dr E - jogo para competências empreendedoras`, ambos com foco no empreendedorismo. O primeiro que tem como principal resultado a construção de um questionário para mapear as competências dos estudantes através das respostas obtidas. Entretanto durante a aplicação do questionário observou-se dificuldades nas três etapas do experimento, a coleta, a tabulação e a análise dos dados. Entre as principais problemas identificados podemos destacar:**
 * ***Grande quantidade de questões, sendo quatro por proficiência, totalizando cinquenta (mais questões adicionais).***
 * ***Previsibilidade devido a pré-definição na ordem e nas respostas.***
 * ***Retrabalho e propensão a erros humanos durante a transferência dos dados do questionário para tabulação.***
